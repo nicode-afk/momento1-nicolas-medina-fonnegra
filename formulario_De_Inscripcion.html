@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+<!--links de horarios y pagina pricipal-->
+    <br />
+      <a href="./horarios.html">horarios</a>
+    <br />
+
+    <li>
+     <a href="./proyectoCocina.html">regresa a la pagina principal</a>
+    </li>
+    <br>
+<!--formulario de datos-->
+    <main>
+        <form   
+            action="./enviado.html"
+            method="post">
+        
+        
+       <label for="name">Nombre estudiante</label>
+       <br>
+       <input type="text"  id="name">
+    <br>
+       <label for="lastname">Apellido estudiante</label>
+       <br>
+       <input type="text"  id="lastname">
+    <br><br>
+        <label for="age">edad estudiante</label>
+        <br>
+       <input type="number"  id="age" max="99"/>
+    <br><br>
+        <label for="place">Direcion de recidencia </label>
+        <br>
+       <input type="text"  id="place" placeholder="Calle 10#10 av10">
+    <br><br>
+        <label for="email">Direcion de correo principal</label>
+        <br>
+       <input type="email"  id="email" placeholder="estudiante@gmail.com">
+        <!--seleccion estracto-->
+        <p>selecciona tu estracto:</p>
+
+        <input type="radio" id="basic_extract"
+        name="extract" value="basic_extract" >
+        <label for="basic_extract">estracto basico</label>
+
+        <input type="radio" id="pro_extract" 
+        name="extract" value="pro_extract">
+        <label for="pro_extract">estracto proo</label>
+
+
+        <input type="radio" id="premium_extract" name="extract"
+        value="premium">
+        <label for="premium_extract">estracto premium</label>
+        <!--no se que agrege -->
+
+        <p>intereses culinarios :</p>
+        <div>
+            <input
+            type="checkbox"
+            id="culinary_interests"
+            name="interests"
+            value="culinary"
+            >
+            <label for="culinary_interests">comida caliente</label>
+        </div>
+        <div>
+            <input
+            type="checkbox"
+            id="culinary_interests_2"
+            name="interests_2"
+            value="culinary_2"
+            >
+            <label for="culinary_interests_2">comida fria</label>
+        </div>
+
+        <!--area de comentarios-->
+        <p>si tiene alguna sugerencia de inclusion porfavor hagalo saber:</p>
+        <textarea name="" id="comentario" rows="4" cols="40"></textarea>
+        <br />
+        <!--indicar nivel culinario-->
+        <label for="">Selecciona el tipo de nivel con el que cuenta de conociminetos</label>
+        <br />
+        <select id="level" name="level" required>
+          <option value="" disabled selected>Seleccione una opción</option>
+          <option value="low">bajo</option>
+          <option value="averege">basico</option>
+          <option value="high">alto</option>
+          <option value="sup">superior</option>
+        </select>
+        <!--enviarr!!!!-->
+<br><br><br><br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+      </form>
+    </main>
+     
+
+</body>
+</html>
